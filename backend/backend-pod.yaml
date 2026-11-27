@@ -7,6 +7,6 @@ metadata:
 spec:
   containers:
     - name: backend
-      image: shweta/backend:latest
+      image: shwetaj2004/backend:latest
       ports:
         - containerPort: 80
