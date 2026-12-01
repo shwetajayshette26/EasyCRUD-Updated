@@ -17,6 +17,6 @@ spec:
     spec:
       containers:
         - name: frontend
-          image: shwetaj2004/frontend:latest
+          image: shwetaj2004/easycrud2-jenkins:frontend
           ports:
             - containerPort: 80
